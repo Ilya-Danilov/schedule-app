@@ -1,5 +1,5 @@
 FROM node:24-slim AS base
-RUN npm install -g pnpm@12.29.0
+RUN npm install -g --ignore-scripts pnpm@12.29.0
 WORKDIR /app
 
 # манифесты нужны всем стадиям установки, чтобы lock-файл совпал
