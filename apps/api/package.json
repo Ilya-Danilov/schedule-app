@@ -6,7 +6,7 @@
     "fastify": "^5.12.10"
   },
   "devDependencies": {
-    "@types/node": "^26.6.12",
+    "@types/node": "^24.19.5",
     "tsx": "^4.23.16"
   },
   "type": "module",
